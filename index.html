@@ -1,0 +1,109 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VANTA® — Off Duty</title>
+  <link rel="stylesheet" href="store.css">
+  <script defer src="store.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <button data-panel="Shop">Shop <i data-icon="down"></i></button>
+      <a href="#arrivals" data-shop="New Arrivals">New Arrivals</a>
+      <a href="#journal">Journal</a>
+      <button data-panel="About">About</button>
+    </nav>
+    <div class="mobile">
+      <button data-panel="Menu" aria-label="Menu"><i data-icon="menu"></i></button>
+      <button data-panel="Search" aria-label="Search"><i data-icon="search"></i></button>
+    </div>
+    <a class="logo" href="./">VANTA<sup>®</sup></a>
+    <div class="tools">
+      <button data-panel="Search" aria-label="Search"><i data-icon="search"></i></button>
+      <button data-panel="Wishlist" aria-label="Wishlist"><i data-icon="heart"></i></button>
+      <button data-panel="Shopping Bag" aria-label="Shopping bag"><i data-icon="bag"></i><span id="count">(0)</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="Featured collections">
+      <div class="copy" aria-live="polite">
+        <div class="eyebrow">DROP 01 &nbsp; / &nbsp; AW 26</div>
+        <h1>Off Duty</h1>
+        <p>Elevated essentials for life in motion.</p>
+        <a class="cta" id="shopDrop" href="#arrivals" data-shop="New Arrivals">Shop the Drop <i data-icon="arrow"></i></a>
+      </div>
+      <div class="controls">
+        <div class="progress"><span id="current">01</span><div></div>02</div>
+        <button aria-label="Previous slide"><i data-icon="arrow"></i></button>
+        <button aria-label="Next slide"><i data-icon="arrow"></i></button>
+      </div>
+    </section>
+    <section id="arrivals">
+      <div class="section-head">
+        <h2>New Arrivals</h2>
+        <button data-shop="All Products">View All <i data-icon="diagonal"></i></button>
+      </div>
+      <div id="grid"></div>
+    </section>
+    <section class="story">
+      <div>
+        <div class="eyebrow">THE LOOKBOOK</div>
+        <h2>In the Details</h2>
+        <button class="cta" data-panel="Shop the Look">Shop the Look <i data-icon="arrow"></i></button>
+      </div>
+    </section>
+    <section id="best">
+      <div class="section-head"><h2>Best Sellers</h2><button data-shop="All Products">Shop All <i data-icon="diagonal"></i></button></div>
+      <div class="cards"></div>
+    </section>
+    <section id="browse" aria-labelledby="category-title">
+      <h2 id="category-title">Shop by Category</h2>
+      <div id="categories"></div>
+    </section>
+    <section id="sets">
+      <h2>Shop the Look</h2>
+      <div class="look">
+        <div class="portrait">
+          <img src="assets/look0.png" width="1122" height="1402" loading="lazy" alt="Model wearing the Core tee, Field cap and Orbit sling">
+          <div id="hotspots"></div>
+        </div>
+        <div class="look-details">
+          <div id="featured" aria-live="polite"></div>
+          <div id="look-dots" role="group" aria-label="Select a product"></div>
+        </div>
+      </div>
+    </section>
+    <section id="journal">
+      <div class="section-head"><h2>The Journal</h2></div>
+      <div id="posts"></div>
+    </section>
+    <section id="services" aria-label="Store services">
+      <a href="#faq" data-service="0"><i data-icon="truck"></i><span>Complimentary shipping<small>Across India in 3–7 business days</small></span></a>
+      <a href="#faq" data-service="1"><i data-icon="return"></i><span>14-day returns<small>See return conditions</small></span></a>
+      <a href="#faq" data-service="2"><i data-icon="size"></i><span>Size guide<small>Find your fit</small></span></a>
+    </section>
+    <section class="info">
+      <div>
+        <h2>First access</h2>
+        <p>Get new drops and restock alerts in your inbox.</p>
+        <form><input type="email" required placeholder="Email address" aria-label="Email address"><button aria-label="Sign up"><i data-icon="arrow"></i></button></form>
+        <p id="notice" role="status">Preview only. No emails will be sent.</p>
+      </div>
+      <div id="faq">
+        <h2>FAQs</h2>
+        <details><summary>Where do you ship?</summary><p>Standard shipping is complimentary across India. Allow 3–7 business days for delivery.</p></details>
+        <details><summary>Can I return an item?</summary><p>Return unworn pieces with their original tags and packaging within 14 days of delivery.</p></details>
+        <details><summary>How do I choose my size?</summary><p>Apparel has a relaxed fit. Choose your usual size or go down one for a closer fit. Ring sizes use the US scale.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><a class="logo" href="./">VANTA<sup>®</sup></a><button data-panel="About">About Vanta</button><button data-panel="Privacy">Privacy</button><a href="#">Back to top ↑</a></footer>
+  <dialog aria-labelledby="panelTitle">
+    <div class="panel-head"><h2 id="panelTitle"></h2><button aria-label="Close" data-close><i data-icon="close"></i></button></div>
+    <div id="content"></div>
+  </dialog>
+</body>
+</html>
+
